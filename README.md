@@ -1,8 +1,8 @@
 # augur.onslaught_skills — Индикатор ролевых навыков в ушах для «Натиска»
 
 [![Game](https://img.shields.io/badge/Мир%20Танков-1.47.0.0-orange.svg)](https://tanki.su/)
-[![Release](img.shields.io/github/v/release/EvilAugur777/augur-onslaught-skills-MT?include_prereleases&label=Последний%20релиз&color=yellow)](https://github.com/EvilAugur777/augur-onslaught-skills-MT/releases/tag/0.7.3-beta))
-[![License: MIT](img.shields.io/badge/Лицензия-MIT-blue.svg)](LICENSE)
+[![Release](https://img.shields.io/github/v/release/EvilAugur777/augur-onslaught-skills-MT?include_prereleases&label=Последний%20релиз&color=yellow)](https://github.com/EvilAugur777/augur-onslaught-skills-MT/releases/tag/0.7.3-beta)
+[![License: MIT](https://img.shields.io/badge/Лицензия-MIT-blue.svg)](LICENSE)
 
 Клиентский мод для режима **«Натиск» (`comp7`)** в **«Мире Танков» (Lesta Games)**, который выводит иконки ролевых навыков команд прямо в панель игроков («уши» слева и справа от ников), избавляя от необходимости постоянно открывать таблицу по клавише `Tab`.
 
